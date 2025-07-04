@@ -122,7 +122,7 @@ create an index.html file in same location where app.js is placed.
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SNS project by AWS Avinash Reddy</title>
+  <title>SNS project by AWS MADHUSREE</title>
   <style>
     body {
       font-family: 'Arial', sans-serif;
@@ -189,7 +189,7 @@ create an index.html file in same location where app.js is placed.
   </style>
 </head>
 <body>
-  <h1>SNS Project by Avinash</h1>
+  <h1>SNS Project by MADHUSREE</h1>
   <form id="emailForm" action="/send-email" method="post">
     <label for="email">Email:</label>
     <input type="email" id="email" name="email" required>
@@ -204,7 +204,7 @@ create an index.html file in same location where app.js is placed.
   </form>
 
   <footer>
-    A project by Avinash Reddy
+    A project by MADHUSREE
   </footer>
 
   <script>
